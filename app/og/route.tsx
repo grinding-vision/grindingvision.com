@@ -1,8 +1,9 @@
 import { ImageResponse } from 'next/og'
 
-export function GET(request: Request) {
-  let url = new URL(request.url)
-  let title = url.searchParams.get('title') || 'Grinding Vision'
+export const dynamic = 'force-static'
+
+export function GET() {
+  const title = 'Grinding Vision'
 
   return new ImageResponse(
     (
