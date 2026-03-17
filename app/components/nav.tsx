@@ -7,6 +7,9 @@ const navItems = {
   '/blog': {
     name: 'news',
   },
+  '/games': {
+    name: 'games',
+  },
 }
 
 export function Navbar() {
