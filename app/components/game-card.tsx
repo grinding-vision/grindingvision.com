@@ -9,9 +9,9 @@ export type StoreLink = {
 
 function StoreBadgeButton({ label, href, iconSrc }: StoreLink) {
   const base =
-    'inline-flex items-center justify-center rounded-md border border-neutral-200 dark:border-neutral-800 transition-colors overflow-hidden'
+    'inline-flex items-center justify-center rounded-md transition-colors overflow-hidden'
   const enabled =
-    'hover:bg-neutral-50 dark:hover:bg-neutral-900 hover:border-neutral-300 dark:hover:border-neutral-700'
+    'hover:bg-neutral-50 dark:hover:bg-neutral-900'
   const disabled = 'opacity-60 cursor-not-allowed'
 
   const content = iconSrc ? (
